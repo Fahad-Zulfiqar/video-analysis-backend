@@ -1,0 +1,14 @@
+NODE_ENV=production
+PORT=5050
+MONGO_URI= 'paste your mongodb uri'
+JWT_SECRET=1sdcfvdvdf3123adc32
+JWT_EXPIRE=30d
+JWT_COOKIE_EXPIRE=30
+BASE_URL=http://localhost:5000/
+FRONTEND_URL=https://video-analysis-navy.vercel.app
+HOST=smtp.gmail.com
+SERVICE=gmail
+EMAIL_PORT=587
+SECURE=true
+USER= your gmail address
+PASS= your gmail password

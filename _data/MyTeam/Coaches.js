@@ -1,0 +1,38 @@
+export const Coaches = [
+  {
+    firstName: "Florian",
+    lastName: "Starlin",
+    email: "Starlin@gmail.com",
+    phone: "017194660145",
+    role: "Team Admin",
+    // viewingTime: "0min 0sec(0 Clips)",
+    // lastLogin: "30.6.2025",
+  },
+  {
+    firstName: "Martin",
+    lastName: "Wolf",
+    email: "Wolf@gmail.com",
+    phone: "017194660145",
+    role: "Coach",
+    // viewingTime: "3min 20sec(0 Clips)",
+    // lastLogin: "30.6.2025",
+  },
+  {
+    firstName: "Sven",
+    lastName: "Rosenbarg",
+    email: "Sven@gmail.com",
+    phone: "017194660145",
+    role: "Team Admin",
+    // viewingTime: "7min 0sec(0 Clips)",
+    // lastLogin: "30.6.2025",
+  },
+  {
+    firstName: "Tony",
+    lastName: "Lee",
+    email: "Tony@gmail.com",
+    phone: "017194660145",
+    role: "Coach",
+    // viewingTime: "1min 0sec(0 Clips)",
+    // lastLogin: "30.6.2025",
+  },
+];
